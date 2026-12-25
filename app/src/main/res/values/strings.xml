@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Lexora</string>
+    <string name="brand_wordmark">lexora</string>
+    <string name="brand_tagline">Learn English &amp; Unlock Possibilities</string>
+    <string name="brand_sub_tagline">Master Grammar. Command Every Room.</string>
+    <string name="course_title">30-Day English Grammar Course</string>
+    <string name="cta_start">Start</string>
+    <string name="cta_get_password">Get Your Password</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_student">Student</string>
+    <string name="nav_staff">Staff</string>
+    <string name="nav_reviews">Reviews</string>
+    <string name="footer_admin">Admin</string>
+    <string name="ai_firebase_notice">Sample AI tutor mode — enable Firebase AI Logic in AI Studio to connect live Gemini responses.</string>
+    <string name="logo_content_description">Lexora logo mark</string>
+    <string name="signature_content_description">Authorized handwritten signature</string>
+</resources>

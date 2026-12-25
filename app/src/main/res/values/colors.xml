@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lexora_primary_purple">#FF4930D9</color>
+    <color name="lexora_secondary_purple">#FF7658F5</color>
+    <color name="lexora_lavender">#FFF5F2FF</color>
+    <color name="lexora_accent_lavender">#FFB9A5FF</color>
+    <color name="lexora_white">#FFFFFFFF</color>
+    <color name="lexora_ink">#FF17143B</color>
+    <color name="lexora_soft_grey">#FFF3F5F8</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Lexora",
+  "description": "30-Day English Grammar Course with editorial lessons, AI grammar tutor, staff portals, and verified certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
